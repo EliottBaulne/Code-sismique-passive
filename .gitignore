@@ -3,6 +3,10 @@ build/
 managed_components/
 sdkconfig.old
 
+# Local Python / macOS upload leftovers
+venv/
+__MACOSX/
+
 # Local editor and OS files
 .DS_Store
 Thumbs.db
