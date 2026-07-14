@@ -1,0 +1,596 @@
+Note: Codel model file loading path is /Users/benja/Desktop/Master/magnetometer-node/hardware/pcb/Expension_card_design/Simulation_mag_v2/
+Warning: can’t find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Background thread stopped with timeout = 0
+Error finding the number of devices: dlsym(0xb3ed7aa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn’t be loaded!
+Error opening code model « /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi »
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace ‘_Get_ng_vvp’
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn’t be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: can’t find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0xb3ed7aa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn’t be loaded!
+Error opening code model « /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi »
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace ‘_Get_ng_vvp’
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn’t be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: there is no circuit loaded.
+Command ‘remcirc’ is ignored.
+Warning: can’t find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0xb3ed7aa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn’t be loaded!
+Error opening code model « /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi »
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace ‘_Get_ng_vvp’
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn’t be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Note: No compatibility mode selected!
+Circuit: KiCad schematic
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Netlist line no. 381:
+Cannot find called subcircuit
+Netlist line no. 382:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u10 vimon_fdap mid mid vs+ iq_src_ina851_fda gain=1e-3
+Netlist line no. 383:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u11 mid vimon_fdap vs- mid iq_src_ina851_fda gain=1e-3
+Netlist line no. 384:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u12 vimon_fdan mid mid vs+ iq_src_ina851_fda gain=1e-3
+Netlist line no. 385:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u13 mid vimon_fdan vs- mid iq_src_ina851_fda gain=1e-3
+Netlist line no. 386:
+Cannot find called subcircuit
+Netlist line no. 387:
+Cannot find called subcircuit
+Netlist line no. 388:
+Cannot find called subcircuit
+Netlist line no. 392:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u2 fda_inp1 fda_inn1 mid n1 aol_1_ina851_fda gain=1e-1 ipos=.5 ineg=-.5
+Netlist line no. 394:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u21 n1968040 mid n1969776 mid n1968254 n1969043 vcm_clamp_ina851_fda gain=1
+Netlist line no. 396:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u22 n1971166 mid n1970642 mid n1970568 n1970740 vcm_clamp_ina851_fda gain=1
+Netlist line no. 398:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u23 n2001567 n2428632 vos_drift_ina851_fda dc=152u pol=1 drift=5u
+Netlist line no. 399:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u24 n1994056 mid n1983614 mid n1983526 n1983714 vcm_clamp_ina851_fda gain=1
+Netlist line no. 401:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u25 n48840 n1979815 vos_drift_ina851_fda dc=2e-3 pol=1 drift=20e-06
+Netlist line no. 402:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u26 n2005420 mid n1985031 mid n1984943 n1985131 vcm_clamp_ina851_fda gain=1
+Netlist line no. 404:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u27 n2005364 mid n1992303 mid n1992215 n1992403 vcm_clamp_ina851_fda gain=1
+Netlist line no. 406:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u28 n85012 mid n1993398 mid n1993310 n1993498 vcm_clamp_ina851_fda gain=1
+Netlist line no. 408:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u29 n2431404 0 vnse1_ina851_fda flw=1 nlf=38 nvr=17
+Netlist line no. 409:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u3 n1 mid mid clamp_fda aol_2_ina851_fda gain=0.75e-3 ipos=26.9 ineg=-26.9
+Netlist line no. 411:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u30 n2431653 0 vnse1_ina851_fda flw=0.1 nlf=38 nvr=17
+Netlist line no. 412:
+Cannot find called subcircuit
+Netlist line no. 413:
+Cannot find called subcircuit
+Netlist line no. 414:
+Cannot find called subcircuit
+Netlist line no. 415:
+Cannot find called subcircuit
+Netlist line no. 416:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u35 vsp_clp_fdap vsn_clp_fdap vouts_fdap mid n2032176 n2032364 clamp_amp_lo_ina851_fda g=1
+Netlist line no. 418:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u36 n2032180 n2032378 claw_clamp_fdap mid claw_src_ina851_fda gain=1 ipos=400m ineg=-400m
+Netlist line no. 420:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u37 vsp_clp_fdan vsn_clp_fdan vouts_fdan mid n2035680 n2035844 clamp_amp_lo_ina851_fda g=1
+Netlist line no. 422:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u38 n2035684 n2035858 claw_clamp_fdan mid claw_src_ina851_fda gain=1 ipos=400m ineg=-400m
+Netlist line no. 424:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u39 n2040885 n2041119 vimon_fdap mid n2040893 n2041081 clamp_amp_lo_ina851_fda g=1
+Netlist line no. 426:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u4 n03654 mid mid n03872 zo_src_ina851_fda gain=1 ipos=30e3 ineg=-30e3
+Netlist line no. 427:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u40 n2043589 n2043823 vimon_fdan mid n2043597 n2043785 clamp_amp_lo_ina851_fda g=1
+Netlist line no. 429:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u41 n2046003 n2046273 n2045997 mid n2046011 n2046235 clamp_amp_hi_ina851_fda g=10
+Netlist line no. 431:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u42 n2040897 n2041095 cl_clamp_fdap mid cl_src_ina851_fda gain=1 ipos=800m ineg=-800m
+Netlist line no. 433:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u43 n2043601 n2043799 cl_clamp_fdan mid cl_src_ina851_fda gain=1 ipos=800m ineg=-800m
+Netlist line no. 435:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u44 n2046015 n2046249 clamp_fda mid gr_src_ina851_fda gain=1 ipos=120m ineg=-120m
+Netlist line no. 437:
+Cannot find called subcircuit
+Netlist line no. 438:
+Cannot find called subcircuit
+Netlist line no. 439:
+Cannot find called subcircuit
+Netlist line no. 440:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u6 n34795 mid mid n35033 zo_src_ina851_fda gain=1 ipos=30e3 ineg=-30e3
+Netlist line no. 441:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u7 n48840 vocm_out mid n_1 aol_2_ina851_fda gain=4.3e-3 ipos=68m ineg=-68m
+Netlist line no. 443:
+Cannot find called subcircuit
+Netlist line no. 444:
+Cannot find called subcircuit
+Netlist line no. 445:
+Cannot find called subcircuit
+Netlist line no. 446:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 447:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*subckt aol_1_ina851_fda vc+ vc- iout+ iout- params: gain=1e-4 ipos=.5 ineg=-.5
+Netlist line no. 458:
+Undefined parameter [gain]
+Netlist line no. 458:
+Cannot compute substitute
+Netlist line no. 479:
+Undefined parameter [gain]
+Netlist line no. 479:
+Cannot compute substitute
+Netlist line no. 497:
+Undefined parameter [g]
+Netlist line no. 497:
+Cannot compute substitute
+Netlist line no. 501:
+Undefined parameter [g]
+Netlist line no. 501:
+Cannot compute substitute
+Netlist line no. 509:
+Undefined parameter [g]
+Netlist line no. 509:
+Cannot compute substitute
+Netlist line no. 513:
+Undefined parameter [g]
+Netlist line no. 513:
+Cannot compute substitute
+Netlist line no. 542:
+Undefined parameter [gain]
+Netlist line no. 542:
+Cannot compute substitute
+Netlist line no. 553:
+Undefined parameter [gain]
+Netlist line no. 553:
+Cannot compute substitute
+Netlist line no. 570:
+Undefined parameter [gain]
+Netlist line no. 570:
+Cannot compute substitute
+Netlist line no. 600:
+Undefined parameter [gain]
+Netlist line no. 600:
+Cannot compute substitute
+Netlist line no. 608:
+Undefined parameter [gain]
+Netlist line no. 608:
+Cannot compute substitute
+Netlist line no. 618:
+Undefined parameter [flw]
+Netlist line no. 618:
+insertnumber: fails.
+s = « *_rin14 n1952526 n1952520 r_noiseless 10m » u=«   9.999999999999999e-12  «  id=0
+Netlist line no. 623:
+Undefined parameter [glf]
+Netlist line no. 623:
+Cannot compute substitute
+Netlist line no. 628:
+Undefined parameter [rnv]
+Netlist line no. 628:
+Cannot compute substitute
+Netlist line no. 629:
+Undefined parameter [rnv]
+Netlist line no. 629:
+Cannot compute substitute
+Netlist line no. 643:
+Undefined parameter [dc]
+Netlist line no. 643:
+Cannot compute substitute
+Netlist line no. 660:
+Subckt Stack underflow.
+Netlist line no. 670:
+Undefined parameter [gain]
+Netlist line no. 670:
+Cannot compute substitute
+Netlist line no. 671:
+Subckt Stack underflow.
+Netlist line no. 731:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_g_aolzo n1944664 mid aol_out n1944884 -88.8
+Netlist line no. 732:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_g_aolzo1 n1944856 mid n1944674 mid -2.125
+Netlist line no. 733:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_g_vcc_buffer vsp_b 0 vsp 0 -1
+Netlist line no. 734:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_g_vee_buffer vsn_b 0 vsn 0 -1
+Netlist line no. 735:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_r1 mid n1941228 r_noiseless 1meg
+Netlist line no. 736:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_r2 mid n1941357 r_noiseless 1meg
+Netlist line no. 737:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_r3 mid n1941951 r_noiseless 1meg
+Netlist line no. 738:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_r4 mid n1942886 r_noiseless 1meg
+Netlist line no. 739:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_r5 mid aol_out r_noiseless 1meg
+Netlist line no. 740:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_rdummy mid n1944884 r_noiseless 1.08k
+Netlist line no. 741:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_rin1 n1941278 inp_in+ r_noiseless 10m
+Netlist line no. 742:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_rin2 n1941282 inp_in- r_noiseless 10m
+Netlist line no. 743:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_rx n1944884 n1944870 r_noiseless 10.8k
+Netlist line no. 744:
+Subckt Stack underflow.
+Netlist line no. 750:
+Subckt Stack underflow.
+Netlist line no. 759:
+Undefined parameter [flwf]
+Netlist line no. 759:
+insertnumber: fails.
+s = « *_u1 n1941278 n1941282 mid n1941228 aol_1_ina851_a1_inamp gain=4e-3 ipos=.5 ineg=-.5 » u=«   9.999999999999999e-12  «  id=0
+Netlist line no. 767:
+Undefined parameter [glff]
+Netlist line no. 767:
+Cannot compute substitute
+Netlist line no. 772:
+Undefined parameter [rnvf]
+Netlist line no. 772:
+Cannot compute substitute
+Netlist line no. 773:
+Undefined parameter [rnvf]
+Netlist line no. 773:
+Cannot compute substitute
+Netlist line no. 780:
+Subckt Stack underflow.
+Netlist line no. 787:
+Undefined parameter [gain]
+Netlist line no. 787:
+Cannot compute substitute
+Netlist line no. 788:
+Subckt Stack underflow.
+Netlist line no. 4:
+Undefined parameter [flw]
+Netlist line no. 4:
+insertnumber: fails.
+s = « * (c) copyright 2022 texas instruments incorporated. all rights reserved.                                            «  u=«   9.999999999999999e-12  «  id=0
+Netlist line no. 9:
+Undefined parameter [glf]
+Netlist line no. 9:
+Cannot compute substitute
+Netlist line no. 14:
+Undefined parameter [rnv]
+Netlist line no. 14:
+Cannot compute substitute
+Netlist line no. 15:
+Undefined parameter [rnv]
+Netlist line no. 15:
+Cannot compute substitute
+Netlist line no. 19:
+Subckt Stack underflow.
+Netlist line no. 29:
+Undefined parameter [dc]
+Netlist line no. 29:
+Cannot compute substitute
+Netlist line no. 30:
+Subckt Stack underflow.
+Netlist line no. 81:
+Cannot find subcircuit.
+Error, illegal subckt call.
+* 2. opax197 model is available in single core(opa197), dual core(opa2197)
+Netlist line no. 82:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*    and quad core(opa4197). 
+Netlist line no. 83:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*****************************************************************************
+Netlist line no. 84:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*subckt opax197 in+ in- vcc vee out
+Netlist line no. 85:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*****************************************************************************
+Netlist line no. 86:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_c1 n24458 n24659 723.4p
+Netlist line no. 87:
+Subckt Stack underflow.
+Netlist line no. 97:
+Undefined parameter [gain]
+Netlist line no. 97:
+Cannot compute substitute
+Netlist line no. 98:
+Subckt Stack underflow.
+Netlist line no. 108:
+Undefined parameter [gain]
+Netlist line no. 108:
+Cannot compute substitute
+Netlist line no. 109:
+Subckt Stack underflow.
+Netlist line no. 116:
+Undefined parameter [gain]
+Netlist line no. 116:
+Cannot compute substitute
+Netlist line no. 117:
+Subckt Stack underflow.
+Netlist line no. 127:
+Undefined parameter [gain]
+Netlist line no. 127:
+Cannot compute substitute
+Netlist line no. 128:
+Subckt Stack underflow.
+Netlist line no. 133:
+Subckt Stack underflow.
+Netlist line no. 402:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*2 8 0 dvn
+Netlist line no. 403:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*1 3 6 7 8 {glf}
+Netlist line no. 404:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*1 3 0 1e9
+Netlist line no. 405:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*2 3 0 1e9
+Netlist line no. 406:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*3 3 6 1e9
+Netlist line no. 407:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*2 6 4 5 0 10
+Netlist line no. 408:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*4 5 0 {rnv}
+Netlist line no. 409:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*5 5 0 {rnv}
+Netlist line no. 410:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*6 3 4 1e9
+Netlist line no. 411:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*7 4 0 1e9
+Netlist line no. 412:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*3 1 2 3 4 1
+Netlist line no. 413:
+Cannot find called subcircuit
+Netlist line no. 413:
+Mismatch: 3 formal but 0 actual params.
+flw=$;glf=$;rnv=$;
+Netlist line no. 413:
+Syntax error: letter [$]
+Netlist line no. 413:
+Expression err: $
+Netlist line no. 413:
+Formula() error.
+|flw=$; glf=$; rnv=$;| : |flw|=|$|
+Netlist line no. 414:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 415:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*subckt vos_drift_opax197 vos+ vos- params: dc=1.712e-05 pol=1 drift=0.5e-6
+Netlist line no. 416:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*1 vos+ vos- value={dc+pol*drift*(temp-27)}
+Netlist line no. 417:
+Cannot find called subcircuit
+Netlist line no. 417:
+Mismatch: 3 formal but 0 actual params.
+dc=$;pol=$;drift=$;
+Netlist line no. 417:
+Syntax error: letter [$]
+Netlist line no. 417:
+Expression err: $
+Netlist line no. 417:
+Formula() error.
+|dc=$; pol=$; drift=$;| : |dc|=|$|
+Netlist line no. 418:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 419:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*subckt zo_src_opax197 vc+ vc- iout+ iout- params: gain=66667 ipos=5e4 ineg=-5e4
+Netlist line no. 420:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*1 iout+ iout- value={limit(gain*v(vc+,vc-),ineg,ipos)}
+Netlist line no. 421:
+Cannot find called subcircuit
+Netlist line no. 421:
+Mismatch: 3 formal but 0 actual params.
+gain=$;ipos=$;ineg=$;
+Netlist line no. 421:
+Syntax error: letter [$]
+Netlist line no. 421:
+Expression err: $
+Netlist line no. 421:
+Formula() error.
+|gain=$; ipos=$; ineg=$;| : |gain|=|$|
+Netlist line no. 1:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 3:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*end of: « /users/benja/desktop/master/magnetometer-node/hardware/pcb/lib/simulation/opax197.lib
+Netlist line no. 5:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*probe     
+Netlist line no. 6:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*probe p(v2)
+Netlist line no. 7:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*probe p(v1)
+Netlist line no. 8:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*probe p(r2)
+stack depth should be zero.
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: can’t find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0xb3ed7aa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn’t be loaded!
+Error opening code model « /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi »
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace ‘_Get_ng_vvp’
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn’t be loaded!
+Note: No compatibility mode selected!
+Circuit: *
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: can’t find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0xb3ed7aa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn’t be loaded!
+Error opening code model « /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi »
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace ‘_Get_ng_vvp’
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn’t be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Error: there aren’t any circuits loaded.

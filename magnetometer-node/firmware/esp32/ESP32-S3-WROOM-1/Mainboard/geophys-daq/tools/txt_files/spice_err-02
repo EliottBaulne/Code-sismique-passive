@@ -1,0 +1,596 @@
+Note: Codel model file loading path is /Users/benja/Desktop/Master/magnetometer-node/hardware/pcb/Expension_card_design/Simulation_mag_v2/
+Warning: can't find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Background thread stopped with timeout = 0
+Error finding the number of devices: dlsym(0x2d1fcfaa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn't be loaded!
+Error opening code model "/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi"
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace '_Get_ng_vvp'
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn't be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: can't find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0x2d1fcfaa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn't be loaded!
+Error opening code model "/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi"
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace '_Get_ng_vvp'
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn't be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: there is no circuit loaded.
+Command 'remcirc' is ignored.
+Warning: can't find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0x2d1fcfaa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn't be loaded!
+Error opening code model "/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi"
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace '_Get_ng_vvp'
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn't be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Note: No compatibility mode selected!
+warning, model type mismatch in line
+s1 vcc out out vcc esd_sw
+warning, model type mismatch in line
+s2 out vee vee out esd_sw
+warning, model type mismatch in line
+s_s1 3 4 1 2 _s1
+warning, model type mismatch in line
+s_s2 3 4 1 2 _s2
+Circuit: KiCad schematic
+Numparam warning: overwriting P,S or X line (linenum == 2).
+Numparam warning: overwriting P,S or X line (linenum == 129).
+Numparam warning: overwriting P,S or X line (linenum == 378).
+Numparam warning: overwriting P,S or X line (linenum == 379).
+Numparam warning: overwriting P,S or X line (linenum == 380).
+Numparam warning: overwriting P,S or X line (linenum == 381).
+Numparam warning: overwriting P,S or X line (linenum == 382).
+Numparam warning: overwriting P,S or X line (linenum == 383).
+Numparam warning: overwriting P,S or X line (linenum == 384).
+Numparam warning: overwriting P,S or X line (linenum == 385).
+Numparam warning: overwriting P,S or X line (linenum == 386).
+Numparam warning: overwriting P,S or X line (linenum == 387).
+Numparam warning: overwriting P,S or X line (linenum == 388).
+Numparam warning: overwriting P,S or X line (linenum == 389).
+Numparam warning: overwriting P,S or X line (linenum == 390).
+Numparam warning: overwriting P,S or X line (linenum == 391).
+Numparam warning: overwriting P,S or X line (linenum == 392).
+Numparam warning: overwriting P,S or X line (linenum == 393).
+Numparam warning: overwriting P,S or X line (linenum == 394).
+Numparam warning: overwriting P,S or X line (linenum == 395).
+Numparam warning: overwriting P,S or X line (linenum == 396).
+Numparam warning: overwriting P,S or X line (linenum == 397).
+Numparam warning: overwriting P,S or X line (linenum == 398).
+Numparam warning: overwriting P,S or X line (linenum == 399).
+Numparam warning: overwriting P,S or X line (linenum == 400).
+Numparam warning: overwriting P,S or X line (linenum == 401).
+Numparam warning: overwriting P,S or X line (linenum == 402).
+Numparam warning: overwriting P,S or X line (linenum == 403).
+Numparam warning: overwriting P,S or X line (linenum == 404).
+Numparam warning: overwriting P,S or X line (linenum == 405).
+Numparam warning: overwriting P,S or X line (linenum == 406).
+Numparam warning: overwriting P,S or X line (linenum == 407).
+Numparam warning: overwriting P,S or X line (linenum == 408).
+Numparam warning: overwriting P,S or X line (linenum == 409).
+Numparam warning: overwriting P,S or X line (linenum == 410).
+Numparam warning: overwriting P,S or X line (linenum == 411).
+Numparam warning: overwriting P,S or X line (linenum == 412).
+Numparam warning: overwriting P,S or X line (linenum == 413).
+Numparam warning: overwriting P,S or X line (linenum == 414).
+Numparam warning: overwriting P,S or X line (linenum == 415).
+Numparam warning: overwriting P,S or X line (linenum == 416).
+Numparam warning: overwriting P,S or X line (linenum == 417).
+Numparam warning: overwriting P,S or X line (linenum == 418).
+Numparam warning: overwriting P,S or X line (linenum == 419).
+Numparam warning: overwriting P,S or X line (linenum == 420).
+Numparam warning: overwriting P,S or X line (linenum == 421).
+Numparam warning: overwriting P,S or X line (linenum == 422).
+Numparam warning: overwriting P,S or X line (linenum == 423).
+Numparam warning: overwriting P,S or X line (linenum == 424).
+Numparam warning: overwriting P,S or X line (linenum == 425).
+Numparam warning: overwriting P,S or X line (linenum == 426).
+Numparam warning: overwriting P,S or X line (linenum == 429).
+Numparam warning: overwriting P,S or X line (linenum == 440).
+Numparam warning: overwriting P,S or X line (linenum == 451).
+Numparam warning: overwriting P,S or X line (linenum == 463).
+Numparam warning: overwriting P,S or X line (linenum == 475).
+Numparam warning: overwriting P,S or X line (linenum == 484).
+Numparam warning: overwriting P,S or X line (linenum == 493).
+Numparam warning: overwriting P,S or X line (linenum == 504).
+Numparam warning: overwriting P,S or X line (linenum == 515).
+Numparam warning: overwriting P,S or X line (linenum == 521).
+Numparam warning: overwriting P,S or X line (linenum == 532).
+Numparam warning: overwriting P,S or X line (linenum == 537).
+Numparam warning: overwriting P,S or X line (linenum == 542).
+Numparam warning: overwriting P,S or X line (linenum == 548).
+Numparam warning: overwriting P,S or X line (linenum == 554).
+Numparam warning: overwriting P,S or X line (linenum == 562).
+Numparam warning: overwriting P,S or X line (linenum == 570).
+Numparam warning: overwriting P,S or X line (linenum == 594).
+Numparam warning: overwriting P,S or X line (linenum == 605).
+Numparam warning: overwriting P,S or X line (linenum == 612).
+Numparam warning: overwriting P,S or X line (linenum == 619).
+Numparam warning: overwriting P,S or X line (linenum == 870).
+Netlist line no. 100:
+! a subckt line!
+Netlist line no. 446:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 577:
+Undefined parameter [gain]
+Netlist line no. 577:
+Cannot compute substitute
+Netlist line no. 638:
+Cannot find called subcircuit
+Netlist line no. 639:
+Cannot find called subcircuit
+Netlist line no. 640:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u2 esdp n1952494 vnse1_ina851_gainstage flw=2 nlf=10 nvr=2.25
+Netlist line no. 641:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u3 esdn n1953158 vnse1_ina851_gainstage flw=2 nlf=10 nvr=2.25
+Netlist line no. 642:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u4 mid n1952494 femt2_ina851_gainstage flwf=1 nlff=1.2k nvrf=570
+Netlist line no. 643:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u5 n1953158 mid femt2_ina851_gainstage flwf=1 nlff=1.2k nvrf=570
+Netlist line no. 644:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u6 n1952520 n1952494 vos_drift_ina851_gainstage dc=10u pol=1 drift=100n
+Netlist line no. 645:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u7 n1952526 mid n1952310 mid n1952176 n1952684 vcm_clamp_ina851_gainstage gain=1
+Netlist line no. 647:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_u8 n1953420 mid n1953248 mid n1953148 n1953552 vcm_clamp_ina851_gainstage gain=1
+Netlist line no. 649:
+Cannot find called subcircuit
+Netlist line no. 650:
+Cannot find called subcircuit
+Netlist line no. 651:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 652:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*subckt esd_out_ina851_gainstage out vcc vee
+Netlist line no. 668:
+Undefined parameter [flwf]
+Netlist line no. 668:
+insertnumber: fails.
+s = "*2 3 0 1e9" u="  9.999999999999999e-12  " id=0
+Netlist line no. 673:
+Undefined parameter [glff]
+Netlist line no. 673:
+Cannot compute substitute
+Netlist line no. 678:
+Undefined parameter [rnvf]
+Netlist line no. 678:
+Cannot compute substitute
+Netlist line no. 679:
+Undefined parameter [rnvf]
+Netlist line no. 679:
+Cannot compute substitute
+Netlist line no. 693:
+Undefined parameter [gain]
+Netlist line no. 693:
+Cannot compute substitute
+Netlist line no. 703:
+Undefined parameter [flw]
+Netlist line no. 703:
+insertnumber: fails.
+s = "*ends vnse1_ina851_gainstage" u="  9.999999999999999e-12  " id=0
+Netlist line no. 708:
+Undefined parameter [glf]
+Netlist line no. 708:
+Cannot compute substitute
+Netlist line no. 713:
+Undefined parameter [rnv]
+Netlist line no. 713:
+Cannot compute substitute
+Netlist line no. 714:
+Undefined parameter [rnv]
+Netlist line no. 714:
+Cannot compute substitute
+Netlist line no. 718:
+Subckt Stack underflow.
+Netlist line no. 728:
+Undefined parameter [dc]
+Netlist line no. 728:
+Cannot compute substitute
+Netlist line no. 729:
+Subckt Stack underflow.
+Netlist line no. 783:
+! a subckt line!
+Netlist line no. 784:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*
+Netlist line no. 785:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*subckt ina851_inamp_h_imon11 1 2 3 4
+Netlist line no. 786:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*_h_imon11 3 4 vh_h_imon11 1k
+Netlist line no. 787:
+Cannot find subcircuit.
+Error, illegal subckt call.
+*h_h_imon11 1 2 0v
+Netlist line no. 788:
+! a subckt line!
+Netlist line no. 9:
+Undefined parameter [gain]
+Netlist line no. 9:
+Cannot compute substitute
+Netlist line no. 21:
+! a subckt line!
+Netlist line no. 378:
+! a subckt line!
+Netlist line no. 379:
+! a subckt line!
+Netlist line no. 380:
+! a subckt line!
+Netlist line no. 381:
+! a subckt line!
+Netlist line no. 382:
+! a subckt line!
+Netlist line no. 534:
+Undefined parameter [gain]
+Netlist line no. 534:
+Cannot compute substitute
+Netlist line no. 383:
+! a subckt line!
+Netlist line no. 534:
+Undefined parameter [gain]
+Netlist line no. 534:
+Cannot compute substitute
+Netlist line no. 535:
+Subckt Stack underflow.
+Netlist line no. 384:
+! a subckt line!
+Netlist line no. 534:
+Undefined parameter [gain]
+Netlist line no. 534:
+Cannot compute substitute
+Netlist line no. 535:
+Subckt Stack underflow.
+Netlist line no. 385:
+! a subckt line!
+Netlist line no. 534:
+Undefined parameter [gain]
+Netlist line no. 534:
+Cannot compute substitute
+Netlist line no. 535:
+Subckt Stack underflow.
+Netlist line no. 386:
+! a subckt line!
+Netlist line no. 387:
+! a subckt line!
+Netlist line no. 388:
+! a subckt line!
+Netlist line no. 389:
+! a subckt line!
+Netlist line no. 390:
+! a subckt line!
+Netlist line no. 391:
+! a subckt line!
+Netlist line no. 448:
+Undefined parameter [gain]
+Netlist line no. 448:
+Cannot compute substitute
+Netlist line no. 449:
+Subckt Stack underflow.
+Netlist line no. 393:
+! a subckt line!
+Netlist line no. 394:
+! a subckt line!
+Netlist line no. 538:
+Undefined parameter [gain]
+Netlist line no. 538:
+Cannot compute substitute
+Netlist line no. 539:
+Subckt Stack underflow.
+Netlist line no. 396:
+! a subckt line!
+Netlist line no. 538:
+Undefined parameter [gain]
+Netlist line no. 538:
+Cannot compute substitute
+Netlist line no. 539:
+Subckt Stack underflow.
+Netlist line no. 562:
+Undefined parameter [dc]
+Netlist line no. 562:
+Cannot compute substitute
+Netlist line no. 563:
+Subckt Stack underflow.
+Netlist line no. 399:
+! a subckt line!
+Netlist line no. 538:
+Undefined parameter [gain]
+Netlist line no. 538:
+Cannot compute substitute
+Netlist line no. 539:
+Subckt Stack underflow.
+Netlist line no. 562:
+Undefined parameter [dc]
+Netlist line no. 562:
+Cannot compute substitute
+Netlist line no. 563:
+Subckt Stack underflow.
+Netlist line no. 402:
+! a subckt line!
+Netlist line no. 538:
+Undefined parameter [gain]
+Netlist line no. 538:
+Cannot compute substitute
+Netlist line no. 539:
+Subckt Stack underflow.
+Netlist line no. 404:
+! a subckt line!
+Netlist line no. 538:
+Undefined parameter [gain]
+Netlist line no. 538:
+Cannot compute substitute
+Netlist line no. 539:
+Subckt Stack underflow.
+Netlist line no. 406:
+! a subckt line!
+Netlist line no. 538:
+Undefined parameter [gain]
+Netlist line no. 538:
+Cannot compute substitute
+Netlist line no. 539:
+Subckt Stack underflow.
+Netlist line no. 544:
+Undefined parameter [flw]
+Netlist line no. 549:
+Undefined parameter [glf]
+Netlist line no. 549:
+Cannot compute substitute
+Netlist line no. 554:
+Undefined parameter [rnv]
+Netlist line no. 554:
+Cannot compute substitute
+Netlist line no. 555:
+Undefined parameter [rnv]
+Netlist line no. 555:
+Cannot compute substitute
+Netlist line no. 559:
+Subckt Stack underflow.
+Netlist line no. 452:
+Undefined parameter [gain]
+Netlist line no. 452:
+Cannot compute substitute
+Netlist line no. 453:
+Subckt Stack underflow.
+Netlist line no. 544:
+Undefined parameter [flw]
+Netlist line no. 549:
+Undefined parameter [glf]
+Netlist line no. 549:
+Cannot compute substitute
+Netlist line no. 554:
+Undefined parameter [rnv]
+Netlist line no. 554:
+Cannot compute substitute
+Netlist line no. 555:
+Undefined parameter [rnv]
+Netlist line no. 555:
+Cannot compute substitute
+Netlist line no. 559:
+Subckt Stack underflow.
+Netlist line no. 491:
+Subckt Stack underflow.
+Netlist line no. 477:
+Subckt Stack underflow.
+Netlist line no. 491:
+Subckt Stack underflow.
+Netlist line no. 477:
+Subckt Stack underflow.
+Netlist line no. 416:
+! a subckt line!
+Netlist line no. 461:
+Undefined parameter [g]
+Netlist line no. 461:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 463:
+Subckt Stack underflow.
+Netlist line no. 494:
+Undefined parameter [gain]
+Netlist line no. 494:
+Cannot compute substitute
+Netlist line no. 495:
+Subckt Stack underflow.
+Netlist line no. 420:
+! a subckt line!
+Netlist line no. 461:
+Undefined parameter [g]
+Netlist line no. 461:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 463:
+Subckt Stack underflow.
+Netlist line no. 494:
+Undefined parameter [gain]
+Netlist line no. 494:
+Cannot compute substitute
+Netlist line no. 495:
+Subckt Stack underflow.
+Netlist line no. 424:
+! a subckt line!
+Netlist line no. 461:
+Undefined parameter [g]
+Netlist line no. 461:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 463:
+Subckt Stack underflow.
+Netlist line no. 574:
+Undefined parameter [gain]
+Netlist line no. 574:
+Cannot compute substitute
+Netlist line no. 575:
+Subckt Stack underflow.
+Netlist line no. 427:
+! a subckt line!
+Netlist line no. 461:
+Undefined parameter [g]
+Netlist line no. 461:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 462:
+Undefined parameter [g]
+Netlist line no. 462:
+Cannot compute substitute
+Netlist line no. 463:
+Subckt Stack underflow.
+Netlist line no. 429:
+! a subckt line!
+Netlist line no. 456:
+Undefined parameter [g]
+Netlist line no. 456:
+Cannot compute substitute
+Netlist line no. 457:
+Undefined parameter [g]
+Netlist line no. 457:
+Cannot compute substitute
+Netlist line no. 457:
+Undefined parameter [g]
+Netlist line no. 457:
+Cannot compute substitute
+Netlist line no. 458:
+Subckt Stack underflow.
+Netlist line no. 498:
+Undefined parameter [gain]
+Netlist line no. 498:
+Cannot compute substitute
+Netlist line no. 499:
+Subckt Stack underflow.
+Netlist line no. 498:
+Undefined parameter [gain]
+Netlist line no. 498:
+Cannot compute substitute
+Netlist line no. 499:
+Subckt Stack underflow.
+Netlist line no. 508:
+Undefined parameter [gain]
+Netlist line no. 508:
+Cannot compute substitute
+Netlist line no. 509:
+Subckt Stack underflow.
+Netlist line no. 437:
+! a subckt line!
+Netlist line no. 438:
+! a subckt line!
+Netlist line no. 439:
+! a subckt line!
+Netlist line no. 574:
+Undefined parameter [gain]
+Netlist line no. 574:
+Cannot compute substitute
+Netlist line no. 575:
+Subckt Stack underflow.
+Netlist line no. 452:
+Undefined parameter [gain]
+Netlist line no. 452:
+Cannot compute substitute
+Netlist line no. 453:
+Subckt Stack underflow.
+Netlist line no. 567:
+Subckt Stack underflow.
+Netlist line no. 571:
+Subckt Stack underflow.
+Netlist line no. 445:
+Subckt Stack underflow.
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: can't find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0x2d1fcfaa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn't be loaded!
+Error opening code model "/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi"
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace '_Get_ng_vvp'
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn't be loaded!
+Note: No compatibility mode selected!
+Circuit: *
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Warning: can't find the initialization file spinit.
+******
+** ngspice-44.2 shared library
+******
+Error finding the number of devices: dlsym(0x2d1fcfaa0, CMdevNum): symbol not found
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.so couldn't be loaded!
+Error opening code model "/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi"
+: dlopen(/Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi, 0x0002): symbol not found in flat namespace '_Get_ng_vvp'
+Error: Library /Applications/KiCad 10/KiCad/KiCad.app/Contents/PlugIns/sim/ngspice/ivlng.vpi couldn't be loaded!
+Note: Compatibility modes selected: ps lt a
+Circuit: *
+Please check your input netlist.
+Error: ngspice.dll cannot recover and awaits to be reset or detached
+Simulation terminated by ngspice. This may be caused by insufficient memory or an internal error. The simulator will be reset.
+Error: there aren't any circuits loaded.
+Error: vector time not found!
+Error: vector time not found!

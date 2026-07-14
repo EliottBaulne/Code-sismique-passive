@@ -1,0 +1,29 @@
+\babel@toc {english}{}\relax 
+\contentsline {section}{\numberline {1}Objectives}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Sensor}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}Digitizer (ADC)}{2}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Signal conditioning}{2}{subsection.1.3}%
+\contentsline {subsection}{\numberline {1.4}Processing and communication}{2}{subsection.1.4}%
+\contentsline {subsection}{\numberline {1.5}Time synchronization}{2}{subsection.1.5}%
+\contentsline {subsection}{\numberline {1.6}Spatial positioning}{2}{subsection.1.6}%
+\contentsline {subsection}{\numberline {1.7}Power management}{3}{subsection.1.7}%
+\contentsline {section}{\numberline {2}Decision}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Sensor}{3}{subsection.2.1}%
+\contentsline {subsubsection}{Set/reset pulses}{3}{section*.2}%
+\contentsline {subsubsection}{Offset}{4}{section*.3}%
+\contentsline {subsection}{\numberline {2.2}Digitizer (ADC)}{5}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Signal conditioning}{7}{subsection.2.3}%
+\contentsline {subsubsection}{Gain}{7}{section*.4}%
+\contentsline {subsubsection}{Antialiasing Filter}{8}{section*.5}%
+\contentsline {subsection}{\numberline {2.4}Time Synchronization and spacial reference}{8}{subsection.2.4}%
+\contentsline {subsubsection}{Time reference}{8}{section*.6}%
+\contentsline {subsubsection}{Spatial positioning}{8}{section*.7}%
+\contentsline {subsection}{\numberline {2.5}Processing and communication}{9}{subsection.2.5}%
+\contentsline {subsubsection}{Micro-Processor}{9}{section*.8}%
+\contentsline {subsection}{\numberline {2.6}Power management}{9}{subsection.2.6}%
+\contentsline {subsubsection}{+9V Sensor Bridge Voltage}{10}{section*.9}%
+\contentsline {subsubsection}{+3.3V Digital}{12}{section*.10}%
+\contentsline {subsubsection}{+3.3V Analog}{13}{section*.11}%
+\contentsline {subsubsection}{+4.5V Analog}{13}{section*.12}%
+\contentsline {subsubsection}{-5\,V Analog}{14}{section*.13}%
+\contentsline {subsubsection}{+18V Set/Reset}{14}{section*.14}%
