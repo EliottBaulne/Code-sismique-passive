@@ -20,9 +20,19 @@ The repository uses `${workspaceFolder}` and VS Code settings variables for
 paths. Local installation paths such as `C:\esp\...` or `/home/<user>/...`
 should stay in your personal VS Code/user settings, not in the repository.
 
-## Notes for this upload
+The checked-in `.vscode/c_cpp_properties.json` intentionally does not set
+`compilerPath` or `compileCommands`. Those values depend on the ESP-IDF version,
+target chip, and local toolchain path. After the ESP-IDF project files are
+present, run `ESP-IDF: Run idf.py reconfigure task` or `idf.py reconfigure` to
+generate `build/compile_commands.json` locally if you want VS Code to use compile
+commands for IntelliSense.
 
-At the time of this setup, the repository only contains README and VS Code
-configuration files. A complete ESP-IDF project usually also includes files such
-as `CMakeLists.txt`, a `main/` source folder, and optionally `sdkconfig` or
-`sdkconfig.defaults`. Add those project files before running `idf.py build`.
+## Project files
+
+Add the ESP-IDF project under `magnetometer-node/` (see that folder's README).
+A complete ESP-IDF project usually includes `CMakeLists.txt`, a `main/` source
+folder, and optionally `sdkconfig` or `sdkconfig.defaults`.
+
+If you previously copied a folder that already contained its own `.git`
+directory, Git may have recorded it as a broken submodule instead of real
+files. Remove any nested `.git` folder before adding project files here.
