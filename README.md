@@ -27,9 +27,12 @@ present, run `ESP-IDF: Run idf.py reconfigure task` or `idf.py reconfigure` to
 generate `build/compile_commands.json` locally if you want VS Code to use compile
 commands for IntelliSense.
 
-## Notes for this upload
+## Project files
 
-At the time of this setup, the repository only contains README and VS Code
-configuration files. A complete ESP-IDF project usually also includes files such
-as `CMakeLists.txt`, a `main/` source folder, and optionally `sdkconfig` or
-`sdkconfig.defaults`. Add those project files before running `idf.py build`.
+Add the ESP-IDF project under `magnetometer-node/` (see that folder's README).
+A complete ESP-IDF project usually includes `CMakeLists.txt`, a `main/` source
+folder, and optionally `sdkconfig` or `sdkconfig.defaults`.
+
+If you previously copied a folder that already contained its own `.git`
+directory, Git may have recorded it as a broken submodule instead of real
+files. Remove any nested `.git` folder before adding project files here.
