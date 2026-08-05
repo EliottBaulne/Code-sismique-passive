@@ -3,7 +3,7 @@
  * @brief Platform-agnostic logic. Only talks to SRC_port.h — no vendor HAL.
  */
 
-#include "shift_register.h"
+#include "shift_register_cond.h"
 #include "SRC_port.h"
 
 /* Cached state. Bit 0 is shifted out first (reaches U5); bit 15 stays in U4. */
