@@ -1,0 +1,9 @@
+idf_component_register(
+    SRCS
+        "shift_register_cond.c"
+        "port_cond/src_port_esp32.c"
+    INCLUDE_DIRS
+        "include"
+    REQUIRES
+        driver
+)
