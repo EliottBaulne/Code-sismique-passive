@@ -1,5 +1,5 @@
 /**
- * @file shift_register.h
+ * @file shift_register_cond.h
  * @brief Driver for the daisy-chained 74HC595 pair (U4 + U5).
  *
  * This header is 100% platform-independent. Porting to a new MCU only
@@ -7,8 +7,8 @@
  *
  */
 
-#ifndef SHIFT_REGISTER_H
-#define SHIFT_REGISTER_H
+#ifndef SHIFT_REGISTER_COND_H
+#define SHIFT_REGISTER_COND_H
 
 #include <stdbool.h>
 #include <stdint.h>
@@ -35,12 +35,12 @@ typedef enum {
     A21        = 15,
 } src_pin_t;
 
-int      src_init(void);
-int      src_set_pin(src_pin_t pin, bool level);
-bool     src_get_pin(src_pin_t pin);
-uint16_t src_get_state(void);
-int      src_update_pins(uint16_t clear_mask, uint16_t set_mask);
-int      src_write_all(uint16_t value);
-void     src_output_enable(bool enable);
+int      SRC_init(void);
+int      SRC_set_pin(src_pin_t pin, bool level);
+bool     SRC_get_pin(src_pin_t pin);
+uint16_t SRC_get_state(void);
+int      SRC_update_pins(uint16_t clear_mask, uint16_t set_mask);
+int      SRC_write_all(uint16_t value);
+void     SRC_output_enable(bool enable);
 
-#endif /* SHIFT_REGISTER_H */
+#endif /* shift_register_cond.h */

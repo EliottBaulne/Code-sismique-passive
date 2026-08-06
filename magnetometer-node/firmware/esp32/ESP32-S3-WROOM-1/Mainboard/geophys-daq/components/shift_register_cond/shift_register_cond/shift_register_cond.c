@@ -72,7 +72,7 @@ int SRC_set_pin(SRC_pin_t pin, bool level)
     return 0;
 }
 
-bool SRC_get_pin(SRC_pin_t pin)
+int SRC_get_pin(SRC_pin_t pin)
 {
     if ((unsigned)pin > 15) {
         return false;
